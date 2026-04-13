@@ -1,0 +1,183 @@
+.plan-generator {
+  max-width: 600px;
+  margin: 20px 0;
+}
+
+.plan-generator h2 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.plan-generator form .form-group {
+  margin-bottom: 20px;
+}
+
+.plan-generator label {
+  display: block;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.plan-generator input {
+  width: 100%;
+  max-width: none;
+  padding: 10px;
+  border: 1px solid #bdc3c7;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.generate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.generate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.study-plan-result {
+  margin-top: 30px;
+}
+
+.study-plan-result h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.plan-summary {
+  background: white;
+  margin-bottom: 20px;
+}
+
+.plan-summary p {
+  margin: 10px 0;
+  color: #555;
+}
+
+.plan-summary strong {
+  color: #2c3e50;
+}
+
+.plan-schedule {
+  margin-bottom: 20px;
+}
+
+.plan-schedule h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.week {
+  background: white;
+  margin-bottom: 15px;
+}
+
+.week h4 {
+  color: #667eea;
+  margin-top: 0;
+}
+
+.topic-list {
+  list-style: none;
+  padding: 0;
+}
+
+.topic-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.topic-list li:last-child {
+  border-bottom: none;
+}
+
+.topic-name {
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.topic-hours {
+  background-color: #e8f0ff;
+  color: #667eea;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.plan-tips {
+  background: #f0f5ff;
+  margin-bottom: 20px;
+}
+
+.plan-tips h3 {
+  color: #667eea;
+  margin-top: 0;
+}
+
+.plan-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plan-tips li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.plan-tips li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.save-plan-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.save-plan-btn:hover {
+  background-color: #229954;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+}
+
+@media (max-width: 768px) {
+  .plan-generator {
+    max-width: 100%;
+  }
+}
